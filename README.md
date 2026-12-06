@@ -13,20 +13,18 @@ Hi there! 👋 I'm Bagan14
 - IoT Projects
 - Learning New Technologies
 
-📂 My Projects
+📁 My Projects
 
-Programming Practice
+1. Smart Accident Detection and Emergency Alert System
+- Completed as a final-semester academic project.
+- Designed to detect accidents and send emergency alerts.
+- Uses IoT technology for accident detection and emergency communication.
+- Original project source code is currently unavailable.
+
+2. Programming Practice
 - C Programming – Basic Programs
 - Java Programming – Hello World
 - Python Programming – Hello World
-
-Currently Learning
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Problem Solving
-
-Future Projects
-- Smart Accident Detection and Emergency Alert System (Planned)
 
 🎯 My Goal
 To become a skilled software developer and build useful real-world projects.
