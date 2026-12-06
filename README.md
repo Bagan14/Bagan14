@@ -14,7 +14,7 @@ Hi there! 👋 I'm Bagan14
 - Learning New Technologies
 
 📂 My Projects
-Programming Practice
+ Programming Practice
 - C Programming – Basic Programs
 - Java Programming – Hello World
 - Python Programming – Hello World
