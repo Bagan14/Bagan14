@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi there! 👋 I'm Bagan14
+🎓 Computer Science Engineering Student
+💻 Learning programming and software development.
+🛠️ Skills
+- C Programming
+- Java
+- Python
+- GitHub
 
-<!--
-**Bagan14/Bagan14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 My Interests
+- Software Development
+- Problem Solving
+- IoT Projects
+- Learning New Technologies
 
-Here are some ideas to get you started:
+📂 My Projects
+- Smart Accident Detection and Emergency Alert System
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 My Goal
+To become a skilled software developer and build useful real-world projects.
+
+Thanks for visiting my profile! 😊
