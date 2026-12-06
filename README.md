@@ -16,10 +16,8 @@ Hi there! 👋 I'm Bagan14
 📁 My Projects
 
 1. Smart Accident Detection and Emergency Alert System
-- Completed as a final-semester academic project.
-- Designed to detect accidents and send emergency alerts.
-- Uses IoT technology for accident detection and emergency communication.
-- Original project source code is currently unavailable.
+- Completed as a 2-semester academic project.
+- view project https://github.com/Bagan14/my-first-repository/tree/main/Smart-Accident-Detection
 
 2. Programming Practice
 - C Programming – Basic Programs
